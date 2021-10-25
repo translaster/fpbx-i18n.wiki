@@ -4,6 +4,14 @@
 
 **Advanced Settings** - Дополнительные настройки
 
+**Announcements** - Приветствия
+
+**Bulk Handler** - Массовый обработчик
+
+**Extension** - Внутренние номера
+
+**System Recordings** - Системные записи
+
 ## Стратегии вызова
 
 **fewestcalls** - менее-вызываемый
