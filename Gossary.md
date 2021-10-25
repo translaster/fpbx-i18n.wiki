@@ -1,4 +1,4 @@
 # Glossary
 
 
-`multi-line` - многолинейные
+**multi-line** - многолинейные
