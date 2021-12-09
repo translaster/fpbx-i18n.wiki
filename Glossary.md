@@ -8,6 +8,14 @@
 
 **Bulk Handler** - Массовый обработчик
 
+**Call Forward** - Перенаправление вызовов
+
+**Call Waiting** - Ожидание вызова
+
+**CDR Reports** - Отчеты CDR
+
+**Contact Manager** - Управление контактами
+
 **Extension** - Внутренние номера
 
 **System Recordings** - Системные записи
