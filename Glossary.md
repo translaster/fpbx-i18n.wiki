@@ -18,6 +18,8 @@
 
 **Extension** - Внутренние номера
 
+**Sound Languages** - Языки подсказок
+
 **System Recordings** - Системные записи
 
 **Time Conditions** - Правила по времени
